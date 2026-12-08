@@ -51,16 +51,13 @@ export function About() {
             id="about-title"
             className="mt-5 text-[2rem] leading-[1.2] font-semibold tracking-tight sm:text-[2.5rem]"
           >
-            Curious by nature.
+            Thoughtful in approach.
             <br />
-            Intentional by design.
+            Purposeful in execution.
           </h2>
 
-          <p className="mt-8 max-w-[28rem] text-base leading-[1.8] text-muted-foreground">
-            I’m a Computer and Information Science graduate drawn to the craft
-            behind great software — from thoughtful interfaces to dependable
-            systems. I enjoy taking a problem apart, finding its simplest shape,
-            and building something people can rely on.
+          <p className="mt-8 max-w-md text-base leading-[1.8] text-muted-foreground">
+           I’m a Computer and Information Science graduate and Full-Stack Developer who enjoys turning ideas into functional, well-crafted web applications. From building intuitive user interfaces to designing reliable APIs and deploying production-ready applications, I care about writing clean code, solving problems, and creating software that works as well as it feels.
           </p>
 
           <Link
