@@ -29,7 +29,7 @@ export function Contact() {
           </h2>
 
           <p className="mt-6 max-w-[27rem] text-base leading-[1.7] text-muted-foreground">
-            Open to junior full-stack opportunities, collaborations, and
+            Open to  full-stack opportunities, collaborations, and
             interesting projects. Have an idea? I’d love to hear about it.
           </p>
 

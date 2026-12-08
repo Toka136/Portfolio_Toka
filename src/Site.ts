@@ -9,8 +9,8 @@ export const siteConfig = {
   ],
   cta: { label: "Let’s talk", href: "#contact" },
   socials: {
-    github: "https://github.com/your-username",
-    linkedin: "https://www.linkedin.com/in/your-username",
+    github: "https://github.com/Toka136",
+    linkedin: "https://www.linkedin.com/in/toka-karam",
   },
   techStack: ["React.js", "Next.js", "Node.js", "Express.js"],
 } as const;
